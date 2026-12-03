@@ -20,5 +20,5 @@
 
 ## Connect With Me
 
-* **GitHub:** [github.com/your-username](https://github.com/Ramya R)
+* **GitHub:** [github.com/your-username](https://github.com/Ramya_R)
 * **Email:** ramyaravindrane2007@gmail.com
