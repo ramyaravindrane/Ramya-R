@@ -20,5 +20,5 @@
 
 ## Connect With Me
 
-* **GitHub:** [github.com/your-username](https://github.com/your-username)
-* **Email:** your.email@example.com
+* **GitHub:** [github.com/your-username](https://github.com/Ramya R)
+* **Email:** ramyaravindrane2007@gmail.com
